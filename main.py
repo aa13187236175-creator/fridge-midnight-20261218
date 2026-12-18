@@ -5,7 +5,7 @@ from pathlib import Path
 LINE = (
     "Opening the fridge at midnight is just checking whether the leftovers "
     "have had a change of heart since dinner, and somehow the answer is "
-    "always a slice of cheese eaten standing up like a raccoon in a "
+    "always a slice of cheese eaten standing up, like a raccoon in a "
     "bathrobe."
 )
 
